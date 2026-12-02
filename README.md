@@ -54,7 +54,7 @@ $config = new Configuration(
 
 ## Документация
 
-Подробная документация: https://docs.novox.ru/share/ixjas2zkvu/p/dokumentatsiya-resto-pulse-php-sdk-OQnGdfha3r
+Подробная документация: https://docs.novox.ru/share/ixjas2zkvu/p/resto-pulse-php-sdk-OQnGdfha3r
 
 ## Лицензия
 
