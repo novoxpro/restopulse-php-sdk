@@ -1,6 +1,6 @@
 # RestoPulse PHP SDK
 
-Официальная PHP-библиотека для работы с Public API платформы RestoPulse.
+Официальная PHP-библиотека для работы с Public API платформы [RestoPulse](https://restopulse.ru/).
 
 ## Установка
 

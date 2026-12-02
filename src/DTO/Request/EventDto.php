@@ -29,7 +29,7 @@ final class EventDto
     public const MAX_PREVIEW_LENGTH = 255;
 
     /** Максимальная длина подробного описания события. */
-    public const MAX_MESSAGE_LENGTH = 2000;
+    public const MAX_MESSAGE_LENGTH = 5000;
 
     /** Максимальное количество дополнительных полей. */
     public const MAX_FIELDS_COUNT = 100;
